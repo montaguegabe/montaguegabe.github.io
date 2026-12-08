@@ -64,15 +64,15 @@ cmake \
 To install OpenCV without CUDA it probably will suffice to use Homebrew.
 
 ### 1.4 Get the code and plug in the driver
-The demo code is on GitHub at [montaguegabe/ironman](https://github.com/montaguegabe/ironman). It is built on the CMake setup from [opengl-tutorials](https://github.com/opengl-tutorials/ogl), which bundles GLFW, GLEW and GLM, so OpenCV and OpenNI2 are the only libraries you have to install yourself.
+The demo code is on GitHub at [montaguegabe/interactive-projection-mapping](https://github.com/montaguegabe/interactive-projection-mapping). It is built on the CMake setup from [opengl-tutorials](https://github.com/opengl-tutorials/ogl), which bundles GLFW, GLEW and GLM, so OpenCV and OpenNI2 are the only libraries you have to install yourself.
 
-OpenNI2 is only a common interface. It finds the actual device drivers by looking in an `OpenNI2/Drivers` folder next to `libOpenNI2.dylib`. The repo keeps a copy of both inside `ironman/`, which is also the working directory the program runs from. For the Kinect V2, build libfreenect2 with `-DBUILD_OPENNI2_DRIVER=ON` and copy the `libfreenect2-openni2.0.dylib` it produces into `ironman/OpenNI2/Drivers`, replacing the one that is there. Before going further, make sure NiViewer (from the OpenNI2 samples) can show you a depth image. If NiViewer can't see the sensor, the demo won't either.
+OpenNI2 is only a common interface. It finds the actual device drivers by looking in an `OpenNI2/Drivers` folder next to `libOpenNI2.dylib`. The repo keeps a copy of both inside `ironman/`, which is also the working directory the program runs from. For the Kinect V2, build libfreenect2 with `-DBUILD_OPENNI2_DRIVER=ON` and copy the `libfreenect2-openni2.0.dylib` it produces into `ironman/OpenNI2/Drivers`. Before going further, make sure NiViewer (from the OpenNI2 samples) can show you a depth image. If NiViewer can't see the sensor, the demo won't either.
 
 Then generate the project:
 
 ```
-git clone https://github.com/montaguegabe/ironman.git
-cd ironman
+git clone https://github.com/montaguegabe/interactive-projection-mapping.git
+cd interactive-projection-mapping
 mkdir build && cd build
 cmake .. -G Xcode
 open Ironman.xcodeproj
@@ -209,4 +209,4 @@ This is a long way from the AWE demos, and the limits show quickly:
 * **You draw by hovering, not touching.** The 3 cm noise floor means the program can't tell your fingertip touching the wall from one held just above it. Real touch input needs a tighter threshold, some smoothing over time and a way to pick out fingertips from the rest of the hand.
 * **The projector also lights up your hand**, as you can see in the photo above, and your hand casts a shadow on the spot you are drawing on.
 
-Those are the next things to try: finding fingertips in the background-subtracted image (this is where OpenCV with CUDA earns its place), adding an eraser and a color picker, and eventually making the wall into a touch screen. That last one is why the project is called Ironman.
+Those are the next things to try: finding fingertips in the background-subtracted image (this is where OpenCV with CUDA earns its place), adding an eraser and a color picker, and eventually making the wall into a touch screen. That last one is why the code still goes by its working name, Ironman.
