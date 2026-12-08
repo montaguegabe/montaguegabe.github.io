@@ -3,12 +3,10 @@ layout: page
 title: About
 permalink: /about/
 ---
-<img style="float: left; width: 10em; border:solid #CCC 1pt; margin-right: 2em" src="https://avatars1.githubusercontent.com/u/10249299">
+<img style="float: left; width: 10em; border-radius: 50%; margin-right: 2em; margin-bottom: 1em" src="{{ '/assets/profile.jpg' | relative_url }}" alt="Gabe Montague">
 
-<div>
-<p>
-I'm a currently student of computer science and engineering at U.C. Berkeley. This website contains various tutorials, demos, and other information related to my programming, with focus in the areas of graphics and AI.
-</p>
-</div>
+This site is a feed of development projects from Gabe Montague.
 
-[jekyll-organization]: https://github.com/montaguegabe
+Gabe is an engineer building [Openbase](https://openbase.cloud) and [Mindful Makers](https://mindfulmakers.xyz), and helping teach AI Studio at MIT. He works on apps, AI, music and 3D.
+
+His main website is [gabemontague.com](https://gabemontague.com). He is also on [GitHub](https://github.com/montaguegabe) and on [LinkedIn](https://www.linkedin.com/in/gabe-montague/).

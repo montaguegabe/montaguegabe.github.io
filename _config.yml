@@ -14,9 +14,9 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Gabe Montague
-email: gabe_montague@berkeley.edu
+email: gabemontague@outlook.com
 description: >- # this means to ignore newlines until "baseurl:"
-  The personal website of Gabe Montague.
+  A feed of development projects from Gabe Montague.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "montaguegabe.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  montaguegabe
