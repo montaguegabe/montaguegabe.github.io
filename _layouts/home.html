@@ -1,34 +1,22 @@
 ---
 layout: default
 ---
+<section class="home-head">
+  <p class="label eyebrow"><span>{{ site.author }}</span><span class="eyebrow-rule" aria-hidden="true"></span><span>Feed</span></p>
+  <h1 class="display-lg">{{ site.title | escape }}</h1>
+  <div class="home-intro">{{ content }}</div>
+</section>
 
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
-
-  {{ content }}
-
-  {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-    <ul class="post-list">
-      {%- for post in site.posts -%}
-      <li>
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
-        <h3>
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
-        </h3>
-        {%- if site.show_excerpts -%}
-          {{ post.excerpt }}
-        {%- endif -%}
-      </li>
-      {%- endfor -%}
-    </ul>
-
-    <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
-  {%- endif -%}
-
-</div>
+{%- if site.posts.size > 0 -%}
+<ul class="post-list">
+  {%- for post in site.posts -%}
+  <li>
+    <a class="post-row" href="{{ post.url | relative_url }}">
+      <time class="label" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <span class="display-md post-row-title">{{ post.title | escape }}</span>
+      <span class="post-row-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  {%- endfor -%}
+</ul>
+{%- endif -%}

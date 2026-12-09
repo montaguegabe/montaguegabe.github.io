@@ -13,20 +13,35 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Gabe Montague
+title: Dispatches
+author: Gabe Montague
 email: gabemontague@outlook.com
 description: >- # this means to ignore newlines until "baseurl:"
   A feed of development projects from Gabe Montague.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "montaguegabe.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://dispatches.gabemontague.com" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  montaguegabe
 linkedin_username: gabe-montague
 
+# The main site, and its navigation bar, which this site repeats. "here" marks this site's own entry.
+main_site: https://gabemontague.com
+nav:
+  - label: Work
+    path: "/#work"
+  - label: Projects
+    path: "/#projects"
+  - label: Portfolio
+    path: "/portfolio"
+  - label: Dispatches
+    here: true
+  - label: Contact
+    path: "/#contact"
+
 # Build settings
 markdown: kramdown
-theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list

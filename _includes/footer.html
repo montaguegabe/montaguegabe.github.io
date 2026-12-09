@@ -1,33 +1,12 @@
-<footer class="site-footer h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
-
-  <div class="wrapper">
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col footer-col-1">
-        <ul class="contact-list">
-          <li class="p-name">
-            {%- if site.author -%}
-              {{ site.author | escape }}
-            {%- else -%}
-              {{ site.title | escape }}
-            {%- endif -%}
-            </li>
-            {%- if site.email -%}
-            <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-            {%- endif -%}
-        </ul>
-      </div>
-
-      <div class="footer-col footer-col-2">
-        <p>{{- escape -}}</p>
-      </div>
-
-      <div class="footer-col footer-col-3">
-        {%- include social.html -%}
-      </div>
+<footer class="site-footer">
+  <div class="site-container site-footer-inner">
+    <p class="site-name">{{ site.author }}</p>
+    <div class="label site-footer-links">
+      <a href="{{ "/about/" | relative_url }}">About</a>
+      <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}/">LinkedIn</a>
+      <a href="{{ "/feed.xml" | relative_url }}">RSS</a>
+      <span>© {{ site.time | date: "%Y" }}</span>
     </div>
-
   </div>
-
 </footer>

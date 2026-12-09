@@ -4,13 +4,13 @@ layout: default
 <article class="post">
 
   <header class="post-header">
-    <h1 class="post-title">{{ page.title | escape }}</h1>
-    <script type="text/javascript"
-        src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-    </script>
+    <p class="label eyebrow">
+      <a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    </p>
+    <h1 class="display-lg post-title">{{ page.title | escape }}</h1>
   </header>
 
-  <div class="post-content">
+  <div class="prose post-content">
     {{ content }}
   </div>
 

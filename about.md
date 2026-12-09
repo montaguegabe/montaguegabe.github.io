@@ -3,7 +3,7 @@ layout: page
 title: About
 permalink: /about/
 ---
-<img style="float: left; width: 10em; border-radius: 50%; margin-right: 2em; margin-bottom: 1em" src="{{ '/assets/profile.jpg' | relative_url }}" alt="Gabe Montague">
+<img class="about-photo" src="{{ '/assets/profile.jpg' | relative_url }}" alt="Gabe Montague">
 
 This site is a feed of development projects from Gabe Montague.
 
