@@ -28,8 +28,6 @@ main_site: https://gabemontague.com
 nav:
   - label: Work
     path: "/#work"
-  - label: Projects
-    path: "/#projects"
   - label: Portfolio
     path: "/portfolio"
   - label: Dispatches
